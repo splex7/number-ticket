@@ -1,0 +1,351 @@
+{
+  "app": "munbanggu-number-ticket",
+  "exportedAt": "2026-12-24T13:37:17.218Z",
+  "state": {
+    "version": 1,
+    "eventTitle": "2026 송년회 행운의 번호 뽑기",
+    "status": "active",
+    "config": {
+      "startNumber": 1,
+      "endNumber": 50,
+      "excludedNumbers": [],
+      "excludedInput": "",
+      "columns": 10,
+      "columnsAuto": true,
+      "soundEnabled": true,
+      "confettiEnabled": true,
+      "animationEnabled": true
+    },
+    "cards": [
+      {
+        "id": "가1",
+        "number": 49,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "나1",
+        "number": 27,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "다1",
+        "number": 17,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "라1",
+        "number": 20,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "마1",
+        "number": 13,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "바1",
+        "number": 25,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "사1",
+        "number": 28,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "아1",
+        "number": 33,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "자1",
+        "number": 40,
+        "revealed": true,
+        "revealedAt": "2026-12-24T13:36:47.605Z"
+      },
+      {
+        "id": "차1",
+        "number": 30,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "가2",
+        "number": 50,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "나2",
+        "number": 31,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "다2",
+        "number": 44,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "라2",
+        "number": 29,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "마2",
+        "number": 43,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "바2",
+        "number": 5,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "사2",
+        "number": 42,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "아2",
+        "number": 37,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "자2",
+        "number": 45,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "차2",
+        "number": 16,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "가3",
+        "number": 18,
+        "revealed": true,
+        "revealedAt": "2026-12-24T13:36:51.307Z"
+      },
+      {
+        "id": "나3",
+        "number": 26,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "다3",
+        "number": 11,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "라3",
+        "number": 7,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "마3",
+        "number": 47,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "바3",
+        "number": 9,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "사3",
+        "number": 38,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "아3",
+        "number": 22,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "자3",
+        "number": 35,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "차3",
+        "number": 41,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "가4",
+        "number": 36,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "나4",
+        "number": 32,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "다4",
+        "number": 24,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "라4",
+        "number": 6,
+        "revealed": true,
+        "revealedAt": "2026-12-24T13:36:54.090Z"
+      },
+      {
+        "id": "마4",
+        "number": 1,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "바4",
+        "number": 19,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "사4",
+        "number": 34,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "아4",
+        "number": 12,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "자4",
+        "number": 10,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "차4",
+        "number": 3,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "가5",
+        "number": 48,
+        "revealed": true,
+        "revealedAt": "2026-12-24T13:36:58.491Z"
+      },
+      {
+        "id": "나5",
+        "number": 4,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "다5",
+        "number": 23,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "라5",
+        "number": 2,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "마5",
+        "number": 15,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "바5",
+        "number": 8,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "사5",
+        "number": 14,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "아5",
+        "number": 46,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "자5",
+        "number": 39,
+        "revealed": false,
+        "revealedAt": null
+      },
+      {
+        "id": "차5",
+        "number": 21,
+        "revealed": false,
+        "revealedAt": null
+      }
+    ],
+    "history": [
+      {
+        "seq": 1,
+        "id": "자1",
+        "number": 40,
+        "revealedAt": "2026-12-24T13:36:47.605Z"
+      },
+      {
+        "seq": 2,
+        "id": "가3",
+        "number": 18,
+        "revealedAt": "2026-12-24T13:36:51.307Z"
+      },
+      {
+        "seq": 3,
+        "id": "라4",
+        "number": 6,
+        "revealedAt": "2026-12-24T13:36:54.090Z"
+      },
+      {
+        "seq": 4,
+        "id": "가5",
+        "number": 48,
+        "revealedAt": "2026-12-24T13:36:58.491Z"
+      }
+    ],
+    "pendingReveal": null,
+    "createdAt": "2026-12-24T13:36:47.111Z",
+    "updatedAt": "2026-12-24T13:37:16.166Z"
+  }
+}

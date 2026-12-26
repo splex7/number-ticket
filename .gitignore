@@ -1,0 +1,5 @@
+.DS_Store
+qa/node_modules
+qa/screens/
+qa/results.json
+qa/results.txt
